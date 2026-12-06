@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Alice",
+        "age": 20,
+        "email": "alice@example.com",
+        "pin": 1234,
+        "accountNo.": "8MdH1&6",
+        "balance": 0
+    },
+    {
+        "name": "Sandip Ghadge ",
+        "age": 22,
+        "email": "sandipghadge@gmail.com",
+        "pin": 2123,
+        "accountNo.": "i62Y3&N",
+        "balance": 1
+    }
+]
